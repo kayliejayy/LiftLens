@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="apps/LiftLensIOS/LiftLensIOS/Assets.xcassets/AppIcon.appiconset/LiftLensIcon-1024.png" alt="LiftLens app icon" width="160">
+</p>
+
 # LiftLens
 
 LiftLens is an iOS fitness app prototype built to help beginners and returning gym users feel more confident starting a workout.
