@@ -33,6 +33,7 @@ Build/
 Pods/
 Carthage/Build/
 node_modules/
+docs/superpowers/
 
 # Local config and secrets
 .env
