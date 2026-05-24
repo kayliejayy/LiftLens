@@ -116,20 +116,34 @@ Planned future directions include:
 
 ```text
 apps/LiftLensIOS/
+  LiftLensIOS.xcodeproj/
   LiftLensIOS/
     App/
+    Assets.xcassets/
     Components/
     Models/
     Screens/
     Vision/
-  LiftLensIOS.xcodeproj/
-
-vendor/
-  yolo26-mlx-swift/
 
 docs/
   demo-video/
-  superpowers/
+
+liftlens_docs_pack/
+  contracts/
+  docs/
+    architecture/
+    hackathon/
+    product/
+    references/
+    roadmaps/
+  scaffold/
+  templates/
+
+vendor/
+  yolo26-mlx-swift/        # Git submodule for YOLO26 MLX Swift exploration
+
+LIFTLENS_CODEX_PROMPT.md
+feedback_audit.md
 ```
 
 ## Status
