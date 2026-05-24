@@ -1,0 +1,3 @@
+[submodule "vendor/yolo26-mlx-swift"]
+	path = vendor/yolo26-mlx-swift
+	url = https://github.com/Vel-Labs/yolo26-mlx-swift.git

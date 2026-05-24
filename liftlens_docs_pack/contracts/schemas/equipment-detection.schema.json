@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EquipmentDetection",
+  "type": "object",
+  "required": [
+    "equipment_type",
+    "timestamp",
+    "confidence",
+    "source"
+  ],
+  "properties": {
+    "equipment_type": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "yolo26mlx",
+        "manual",
+        "catalog",
+        "mock"
+      ]
+    },
+    "bbox": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,478 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A0001010000000000000001 /* LiftLensApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000001 /* LiftLensApp.swift */; };
+		0A0001010000000000000002 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000002 /* AppState.swift */; };
+		0A0001010000000000000003 /* LiftLensModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000003 /* LiftLensModels.swift */; };
+		0A0001010000000000000004 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000004 /* DesignSystem.swift */; };
+		0A0001010000000000000005 /* PrimaryActionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000005 /* PrimaryActionButton.swift */; };
+		0A0001010000000000000006 /* FlowRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000006 /* FlowRootView.swift */; };
+		0A0001010000000000000007 /* WelcomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000007 /* WelcomeScreen.swift */; };
+		0A0001010000000000000008 /* OnboardingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000008 /* OnboardingScreen.swift */; };
+		0A0001010000000000000009 /* WorkoutRecommendationScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000009 /* WorkoutRecommendationScreen.swift */; };
+		0A000101000000000000000A /* ExerciseDetailScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A000201000000000000000A /* ExerciseDetailScreen.swift */; };
+		0A000101000000000000000B /* TrackingCameraScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A000201000000000000000B /* TrackingCameraScreen.swift */; };
+		0A000101000000000000000C /* WorkoutSummaryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A000201000000000000000C /* WorkoutSummaryScreen.swift */; };
+		0A000101000000000000000D /* RoadmapScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A000201000000000000000D /* RoadmapScreen.swift */; };
+		0A000101000000000000000E /* WorkoutRecommendationEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A000201000000000000000E /* WorkoutRecommendationEngine.swift */; };
+		0A000101000000000000000F /* WorkoutNotesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A000201000000000000000F /* WorkoutNotesScreen.swift */; };
+		0A0001010000000000000010 /* LiftLensVisionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000010 /* LiftLensVisionEngine.swift */; };
+		0A0001010000000000000011 /* YOLO26LiftLensVisionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000011 /* YOLO26LiftLensVisionEngine.swift */; };
+		0A0001010000000000000012 /* VisionBenchmarkRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000012 /* VisionBenchmarkRecorder.swift */; };
+		0A0001010000000000000013 /* YOLO26MLXSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 0A000C010000000000000001 /* YOLO26MLXSwift */; };
+		0A0001010000000000000014 /* BodyPoseEstimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000014 /* BodyPoseEstimator.swift */; };
+		0A0001010000000000000015 /* SquatMovementAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000015 /* SquatMovementAnalyzer.swift */; };
+		0A0001010000000000000016 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000016 /* Assets.xcassets */; };
+		0A0001010000000000000017 /* TodayScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000017 /* TodayScreen.swift */; };
+		0A0001010000000000000018 /* yolo26n-mlx-swift in Resources */ = {isa = PBXBuildFile; fileRef = 0A0002010000000000000018 /* yolo26n-mlx-swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A0002010000000000000001 /* LiftLensApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiftLensApp.swift; sourceTree = "<group>"; };
+		0A0002010000000000000002 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		0A0002010000000000000003 /* LiftLensModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiftLensModels.swift; sourceTree = "<group>"; };
+		0A0002010000000000000004 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		0A0002010000000000000005 /* PrimaryActionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrimaryActionButton.swift; sourceTree = "<group>"; };
+		0A0002010000000000000006 /* FlowRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlowRootView.swift; sourceTree = "<group>"; };
+		0A0002010000000000000007 /* WelcomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeScreen.swift; sourceTree = "<group>"; };
+		0A0002010000000000000008 /* OnboardingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingScreen.swift; sourceTree = "<group>"; };
+		0A0002010000000000000009 /* WorkoutRecommendationScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutRecommendationScreen.swift; sourceTree = "<group>"; };
+		0A000201000000000000000A /* ExerciseDetailScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseDetailScreen.swift; sourceTree = "<group>"; };
+		0A000201000000000000000B /* TrackingCameraScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingCameraScreen.swift; sourceTree = "<group>"; };
+		0A000201000000000000000C /* WorkoutSummaryScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutSummaryScreen.swift; sourceTree = "<group>"; };
+		0A000201000000000000000D /* RoadmapScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoadmapScreen.swift; sourceTree = "<group>"; };
+		0A000201000000000000000E /* WorkoutRecommendationEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutRecommendationEngine.swift; sourceTree = "<group>"; };
+		0A000201000000000000000F /* WorkoutNotesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutNotesScreen.swift; sourceTree = "<group>"; };
+		0A0002010000000000000010 /* LiftLensVisionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiftLensVisionEngine.swift; sourceTree = "<group>"; };
+		0A0002010000000000000011 /* YOLO26LiftLensVisionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YOLO26LiftLensVisionEngine.swift; sourceTree = "<group>"; };
+		0A0002010000000000000012 /* VisionBenchmarkRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisionBenchmarkRecorder.swift; sourceTree = "<group>"; };
+		0A0002010000000000000014 /* BodyPoseEstimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BodyPoseEstimator.swift; sourceTree = "<group>"; };
+		0A0002010000000000000015 /* SquatMovementAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SquatMovementAnalyzer.swift; sourceTree = "<group>"; };
+		0A0002010000000000000016 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0A0002010000000000000017 /* TodayScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayScreen.swift; sourceTree = "<group>"; };
+		0A0002010000000000000018 /* yolo26n-mlx-swift */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "yolo26n-mlx-swift"; path = "../../../vendor/yolo26-mlx-swift/models/yolo26n-mlx-swift"; sourceTree = "<group>"; };
+		0A0002020000000000000001 /* LiftLensIOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LiftLensIOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0A0003010000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A0001010000000000000013 /* YOLO26MLXSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A0004010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				0A0004020000000000000001 /* LiftLensIOS */,
+				0A0004030000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0A0004020000000000000001 /* LiftLensIOS */ = {
+			isa = PBXGroup;
+			children = (
+				0A0004040000000000000001 /* App */,
+				0A0004040000000000000002 /* Models */,
+				0A0004040000000000000003 /* Components */,
+				0A0004040000000000000004 /* Screens */,
+				0A0004040000000000000005 /* Vision */,
+				0A0002010000000000000016 /* Assets.xcassets */,
+				0A0002010000000000000018 /* yolo26n-mlx-swift */,
+			);
+			path = LiftLensIOS;
+			sourceTree = "<group>";
+		};
+		0A0004030000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0A0002020000000000000001 /* LiftLensIOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0A0004040000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				0A0002010000000000000001 /* LiftLensApp.swift */,
+				0A0002010000000000000002 /* AppState.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		0A0004040000000000000002 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0A0002010000000000000003 /* LiftLensModels.swift */,
+				0A000201000000000000000E /* WorkoutRecommendationEngine.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0A0004040000000000000003 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				0A0002010000000000000004 /* DesignSystem.swift */,
+				0A0002010000000000000005 /* PrimaryActionButton.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		0A0004040000000000000004 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				0A0002010000000000000006 /* FlowRootView.swift */,
+				0A0002010000000000000017 /* TodayScreen.swift */,
+				0A0002010000000000000007 /* WelcomeScreen.swift */,
+				0A0002010000000000000008 /* OnboardingScreen.swift */,
+				0A0002010000000000000009 /* WorkoutRecommendationScreen.swift */,
+				0A000201000000000000000A /* ExerciseDetailScreen.swift */,
+				0A000201000000000000000B /* TrackingCameraScreen.swift */,
+				0A000201000000000000000C /* WorkoutSummaryScreen.swift */,
+				0A000201000000000000000D /* RoadmapScreen.swift */,
+				0A000201000000000000000F /* WorkoutNotesScreen.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		0A0004040000000000000005 /* Vision */ = {
+			isa = PBXGroup;
+			children = (
+				0A0002010000000000000010 /* LiftLensVisionEngine.swift */,
+				0A0002010000000000000011 /* YOLO26LiftLensVisionEngine.swift */,
+				0A0002010000000000000012 /* VisionBenchmarkRecorder.swift */,
+				0A0002010000000000000014 /* BodyPoseEstimator.swift */,
+				0A0002010000000000000015 /* SquatMovementAnalyzer.swift */,
+			);
+			path = Vision;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0A0005010000000000000001 /* LiftLensIOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A0009010000000000000002 /* Build configuration list for PBXNativeTarget "LiftLensIOS" */;
+			buildPhases = (
+				0A0006010000000000000001 /* Sources */,
+				0A0003010000000000000001 /* Frameworks */,
+				0A0007010000000000000001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LiftLensIOS;
+			packageProductDependencies = (
+				0A000C010000000000000001 /* YOLO26MLXSwift */,
+			);
+			productName = LiftLensIOS;
+			productReference = 0A0002020000000000000001 /* LiftLensIOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0A0008010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					0A0005010000000000000001 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = 0A0009010000000000000001 /* Build configuration list for PBXProject "LiftLensIOS" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0A0004010000000000000001;
+			packageReferences = (
+				0A000B010000000000000001 /* XCLocalSwiftPackageReference "../../vendor/yolo26-mlx-swift" */,
+			);
+			productRefGroup = 0A0004030000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0A0005010000000000000001 /* LiftLensIOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A0007010000000000000001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A0001010000000000000016 /* Assets.xcassets in Resources */,
+				0A0001010000000000000018 /* yolo26n-mlx-swift in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A0006010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0A0001010000000000000001 /* LiftLensApp.swift in Sources */,
+				0A0001010000000000000002 /* AppState.swift in Sources */,
+				0A0001010000000000000003 /* LiftLensModels.swift in Sources */,
+				0A000101000000000000000E /* WorkoutRecommendationEngine.swift in Sources */,
+				0A0001010000000000000004 /* DesignSystem.swift in Sources */,
+				0A0001010000000000000005 /* PrimaryActionButton.swift in Sources */,
+				0A0001010000000000000006 /* FlowRootView.swift in Sources */,
+				0A0001010000000000000017 /* TodayScreen.swift in Sources */,
+				0A0001010000000000000007 /* WelcomeScreen.swift in Sources */,
+				0A0001010000000000000008 /* OnboardingScreen.swift in Sources */,
+				0A0001010000000000000009 /* WorkoutRecommendationScreen.swift in Sources */,
+				0A000101000000000000000A /* ExerciseDetailScreen.swift in Sources */,
+				0A000101000000000000000B /* TrackingCameraScreen.swift in Sources */,
+				0A000101000000000000000C /* WorkoutSummaryScreen.swift in Sources */,
+				0A000101000000000000000D /* RoadmapScreen.swift in Sources */,
+				0A000101000000000000000F /* WorkoutNotesScreen.swift in Sources */,
+				0A0001010000000000000010 /* LiftLensVisionEngine.swift in Sources */,
+				0A0001010000000000000011 /* YOLO26LiftLensVisionEngine.swift in Sources */,
+				0A0001010000000000000012 /* VisionBenchmarkRecorder.swift in Sources */,
+				0A0001010000000000000014 /* BodyPoseEstimator.swift in Sources */,
+				0A0001010000000000000015 /* SquatMovementAnalyzer.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0A000A010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0A000A010000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0A000A010000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RF8C79SLSV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LiftLens;
+				INFOPLIST_KEY_NSCameraUsageDescription = "LiftLens uses the camera to track workout movement on device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liftlens.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0A000A010000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RF8C79SLSV;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LiftLens;
+				INFOPLIST_KEY_NSCameraUsageDescription = "LiftLens uses the camera to track workout movement on device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liftlens.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A0009010000000000000001 /* Build configuration list for PBXProject "LiftLensIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A000A010000000000000001 /* Debug */,
+				0A000A010000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0A0009010000000000000002 /* Build configuration list for PBXNativeTarget "LiftLensIOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A000A010000000000000003 /* Debug */,
+				0A000A010000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		0A000B010000000000000001 /* XCLocalSwiftPackageReference "../../vendor/yolo26-mlx-swift" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../vendor/yolo26-mlx-swift";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0A000C010000000000000001 /* YOLO26MLXSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A000B010000000000000001 /* XCLocalSwiftPackageReference "../../vendor/yolo26-mlx-swift" */;
+			productName = YOLO26MLXSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0A0008010000000000000001 /* Project object */;
+}

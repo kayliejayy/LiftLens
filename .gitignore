@@ -1,0 +1,50 @@
+# macOS
+.DS_Store
+._*
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+**/DerivedData/
+**/DerivedData-*/
+
+# Xcode build products
+build/
+Build/
+*.ipa
+*.dSYM
+*.dSYM.zip
+*.app.dSYM
+*.xcarchive
+*.o
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+
+# Swift Package Manager
+.build/
+**/.build/
+.swiftpm/
+
+# Dependency and generated folders
+Pods/
+Carthage/Build/
+node_modules/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.mobileprovision
+*.cer
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+*.tmp

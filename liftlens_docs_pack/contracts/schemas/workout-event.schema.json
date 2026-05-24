@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WorkoutEvent",
+  "type": "object",
+  "required": [
+    "event_type",
+    "timestamp",
+    "source",
+    "confidence"
+  ],
+  "properties": {
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "rep_detected",
+        "set_started",
+        "set_completed",
+        "exercise_suggested",
+        "form_cue",
+        "session_summary"
+      ]
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "exercise_id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "yolo26mlx",
+        "manual",
+        "catalog",
+        "state_machine",
+        "mock"
+      ]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

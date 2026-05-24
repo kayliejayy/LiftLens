@@ -1,0 +1,63 @@
+{
+  "exercises": [
+    {
+      "id": "bodyweight_squat",
+      "name": "Bodyweight Squat",
+      "primary_muscle_group": "legs",
+      "secondary_muscle_groups": [
+        "glutes",
+        "core"
+      ],
+      "equipment": [],
+      "difficulty": "beginner",
+      "rep_tracking_strategy": "person_bbox_vertical_state_machine",
+      "instructions": "Stand tall, descend under control, return to standing."
+    },
+    {
+      "id": "push_up",
+      "name": "Push-Up",
+      "primary_muscle_group": "chest",
+      "secondary_muscle_groups": [
+        "triceps",
+        "shoulders",
+        "core"
+      ],
+      "equipment": [
+        "yoga_mat"
+      ],
+      "difficulty": "beginner_intermediate",
+      "rep_tracking_strategy": "controlled_side_camera_state_machine",
+      "instructions": "Maintain a straight body line and press from the floor."
+    },
+    {
+      "id": "dumbbell_curl",
+      "name": "Dumbbell Curl",
+      "primary_muscle_group": "biceps",
+      "secondary_muscle_groups": [
+        "forearms"
+      ],
+      "equipment": [
+        "dumbbell"
+      ],
+      "difficulty": "beginner",
+      "rep_tracking_strategy": "custom_equipment_tracking_stretch",
+      "instructions": "Keep elbows near torso and curl with controlled motion."
+    },
+    {
+      "id": "dumbbell_row",
+      "name": "Dumbbell Row",
+      "primary_muscle_group": "back",
+      "secondary_muscle_groups": [
+        "biceps",
+        "rear_delts"
+      ],
+      "equipment": [
+        "dumbbell",
+        "bench"
+      ],
+      "difficulty": "intermediate",
+      "rep_tracking_strategy": "future_pose_or_equipment_tracking",
+      "instructions": "Hinge or support on bench and row the dumbbell toward torso."
+    }
+  ]
+}

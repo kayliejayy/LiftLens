@@ -1,0 +1,10 @@
+{
+  "event_type": "session_summary",
+  "timestamp": "2026-05-18T10:32:00-05:00",
+  "source": "mock",
+  "confidence": 1.0,
+  "metadata": {
+    "claim": "Apple Watch real-time heart rate is integrated",
+    "problem": "Invalid unless actual HealthKit/watchOS integration exists"
+  }
+}

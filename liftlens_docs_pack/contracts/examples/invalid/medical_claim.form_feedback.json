@@ -1,0 +1,7 @@
+{
+  "level": "review",
+  "exercise_id": "deadlift",
+  "message": "Your form is medically safe and you cannot get injured.",
+  "confidence": 1.0,
+  "not_medical_advice": false
+}

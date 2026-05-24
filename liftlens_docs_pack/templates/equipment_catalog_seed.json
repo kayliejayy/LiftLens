@@ -1,0 +1,50 @@
+{
+  "equipment": [
+    {
+      "id": "dumbbell",
+      "name": "Dumbbell",
+      "suggested_exercises": [
+        "dumbbell_curl",
+        "dumbbell_row",
+        "goblet_squat",
+        "shoulder_press"
+      ]
+    },
+    {
+      "id": "kettlebell",
+      "name": "Kettlebell",
+      "suggested_exercises": [
+        "goblet_squat",
+        "kettlebell_swing",
+        "kettlebell_row"
+      ]
+    },
+    {
+      "id": "resistance_band",
+      "name": "Resistance Band",
+      "suggested_exercises": [
+        "band_row",
+        "band_curl",
+        "band_pull_apart"
+      ]
+    },
+    {
+      "id": "bench",
+      "name": "Bench/Chair",
+      "suggested_exercises": [
+        "incline_push_up",
+        "step_up",
+        "dumbbell_row"
+      ]
+    },
+    {
+      "id": "yoga_mat",
+      "name": "Yoga Mat",
+      "suggested_exercises": [
+        "push_up",
+        "plank",
+        "mountain_climber"
+      ]
+    }
+  ]
+}
