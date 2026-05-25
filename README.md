@@ -51,6 +51,33 @@ This version is intentionally focused. It proves the core loop before expanding 
 - TikTok: [TikTok LiftLens demo post](https://www.tiktok.com/@jordyn.2.0/video/7643485233811115277)
 - LinkedIn: [Linked In LiftLens demo post](https://www.linkedin.com/posts/kaylierader_yolomlx-ugcPost-7464341962574225409-Ggt6/)
 
+## How To Run
+
+1. Clone the repository with submodules:
+
+```bash
+git clone --recurse-submodules https://github.com/kayliejayy/LiftLens.git
+```
+
+2. Open the Xcode project:
+
+```bash
+open apps/LiftLensIOS/LiftLensIOS.xcodeproj
+```
+
+3. Select the `LiftLensIOS` scheme and run it on an iPhone or iOS Simulator.
+
+For the camera-based workout tracking demo, use a physical iPhone so the app can access a live camera feed.
+
+## Hardware Used
+
+- MacBook Pro with M1 Pro and 16GB memory
+- iPhone 16 Pro Max for the live camera demo
+
+## Model Variant
+
+LiftLens uses `YOLO26n MLX` for low-latency on-device person tracking exploration. The Swift integration uses the community implementation [Vel-Labs/yolo26-mlx-swift](https://github.com/Vel-Labs/yolo26-mlx-swift), included as a Git submodule and referenced by the iOS project.
+
 ## Product Intent
 
 LiftLens is designed around confidence and clarity.
@@ -79,7 +106,7 @@ The prototype uses:
 - SwiftUI for the app interface
 - AVFoundation for camera access and preview
 - Apple Vision for body pose observations
-- YOLO26 / YOLO26-MLX-SWIFT exploration for on-device primary subject tracking
+- YOLO26n MLX through the Swift community implementation for on-device primary subject tracking exploration
 - local-first workout data for the demo flow
 
 The intended vision architecture is:
